@@ -513,6 +513,15 @@
       "pillar": "Knowledge",
       "lens": "Konsep",
       "dek": "Setelah edisi kemarin menempatkan biaya modal sebagai lantai aritmetika, hari ini kita memeriksa lantai epistemik yang sering tak terlihat: seberapa akurat keyakinan seorang ahli, dan kapan keyakinan itu boleh menjadi dasar keputusan."
+    },
+    {
+      "uid": "mx6f39n08s6n",
+      "date": "2026-12-03",
+      "slug": "org-learning",
+      "title": "Organisasi belajar vs sekadar menumpuk dokumen",
+      "pillar": "Knowledge",
+      "lens": "Konsep",
+      "dek": "Edisi 1 Desember mengukur kalibrasi, seberapa jujur seseorang menilai batas pengetahuannya sendiri. Hari ini ukuran yang sama dipindahkan ke tingkat organisasi: seberapa mahal membuat orang lain menguasai kembali apa yang sudah kita ketahui."
     }
   ],
   "theses": [
@@ -522,5 +531,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-03"
 }
