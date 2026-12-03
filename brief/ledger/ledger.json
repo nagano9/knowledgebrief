@@ -522,6 +522,15 @@
       "pillar": "Knowledge",
       "lens": "Konsep",
       "dek": "Edisi 1 Desember mengukur kalibrasi, seberapa jujur seseorang menilai batas pengetahuannya sendiri. Hari ini ukuran yang sama dipindahkan ke tingkat organisasi: seberapa mahal membuat orang lain menguasai kembali apa yang sudah kita ketahui."
+    },
+    {
+      "uid": "mx830551dh9n",
+      "date": "2026-12-04",
+      "slug": "sintesis-pekanan",
+      "title": "Sintesis pekanan & rekapitulasi tesis",
+      "pillar": "Sintesis",
+      "lens": "Sintesis",
+      "dek": "Setelah kemarin memisahkan organisasi belajar dari gudang dokumen, sintesis pekan ini menguji apakah hurdle rate, kalibrasi, dan laju belajar sebenarnya satu struktur yang sama: ambang, ekspektasi, dan pembanding."
     }
   ],
   "theses": [
@@ -531,5 +540,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
