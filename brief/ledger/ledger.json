@@ -549,6 +549,15 @@
       "pillar": "Strategy",
       "lens": "Konsep",
       "dek": "Edisi 30 November menaruh biaya modal di penyebut keputusan; hari ini kita uji pembilangnya, sebab selisih ROIC di atas WACC hanya bernilai bila ia bertahan lebih dari satu siklus."
+    },
+    {
+      "uid": "mxeegbjipuwu",
+      "date": "2026-12-08",
+      "slug": "agency-incentives",
+      "title": "Principal-Agent & insentif",
+      "pillar": "Organisasi",
+      "lens": "Konsep",
+      "dek": "Kemarin kita membahas mengapa moat bisa bertahan; hari ini kita pindah ke orang yang ditugasi menjaganya, dan mengapa insentif kepemilikan justru paling sering bocor di titik itu."
     }
   ],
   "theses": [
@@ -558,5 +567,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
