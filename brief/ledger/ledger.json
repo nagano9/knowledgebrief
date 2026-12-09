@@ -558,6 +558,15 @@
       "pillar": "Organisasi",
       "lens": "Konsep",
       "dek": "Kemarin kita membahas mengapa moat bisa bertahan; hari ini kita pindah ke orang yang ditugasi menjaganya, dan mengapa insentif kepemilikan justru paling sering bocor di titik itu."
+    },
+    {
+      "uid": "mxfs652y8bwp",
+      "date": "2026-12-09",
+      "slug": "tacit-knowledge",
+      "title": "Pengetahuan tacit vs eksplisit",
+      "pillar": "Knowledge",
+      "lens": "Konsep",
+      "dek": "Kemarin kita membedah principal-agent dan insentif; hari ini objeknya bergeser dari perilaku agen ke aset yang tidak pernah masuk neraca dan sering tidak punya pemilik: pengetahuan yang menempel pada orang, bukan pada sistem."
     }
   ],
   "theses": [
@@ -567,5 +576,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }
