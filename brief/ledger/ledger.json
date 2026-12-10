@@ -567,6 +567,15 @@
       "pillar": "Knowledge",
       "lens": "Konsep",
       "dek": "Kemarin kita membedah principal-agent dan insentif; hari ini objeknya bergeser dari perilaku agen ke aset yang tidak pernah masuk neraca dan sering tidak punya pemilik: pengetahuan yang menempel pada orang, bukan pada sistem."
+    },
+    {
+      "uid": "mxhfghgrdoxt",
+      "date": "2026-12-10",
+      "slug": "bias-sunk-cost",
+      "title": "Bias & sunken-cost",
+      "pillar": "Decision",
+      "lens": "Konsep",
+      "dek": "Edisi kemarin membahas pengetahuan yang tidak bisa dituliskan; hari ini membahas biaya yang tidak bisa dihentikan, dan keduanya bertemu di titik yang sama, yaitu apa yang tidak pernah muncul di lembar keputusan."
     }
   ],
   "theses": [
@@ -576,5 +585,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }
