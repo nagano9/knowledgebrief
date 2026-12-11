@@ -576,6 +576,15 @@
       "pillar": "Decision",
       "lens": "Konsep",
       "dek": "Edisi kemarin membahas pengetahuan yang tidak bisa dituliskan; hari ini membahas biaya yang tidak bisa dihentikan, dan keduanya bertemu di titik yang sama, yaitu apa yang tidak pernah muncul di lembar keputusan."
+    },
+    {
+      "uid": "mxix3t4d392m",
+      "date": "2026-12-11",
+      "slug": "sintesis-pekanan",
+      "title": "Sintesis pekanan & rekapitulasi tesis",
+      "pillar": "Sintesis",
+      "lens": "Sintesis",
+      "dek": "Empat edisi pekan ini masing-masing menjawab satu pertanyaan, dan hari ini keempatnya disusun ulang menjadi satu rantai sebab: mengapa keunggulan yang bertahan lebih sering hilang lewat keputusan internal daripada lewat serangan pesaing."
     }
   ],
   "theses": [
@@ -585,5 +594,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
