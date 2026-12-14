@@ -585,6 +585,15 @@
       "pillar": "Sintesis",
       "lens": "Sintesis",
       "dek": "Empat edisi pekan ini masing-masing menjawab satu pertanyaan, dan hari ini keempatnya disusun ulang menjadi satu rantai sebab: mengapa keunggulan yang bertahan lebih sering hilang lewat keputusan internal daripada lewat serangan pesaing."
+    },
+    {
+      "uid": "mxn4185wbboh",
+      "date": "2026-12-14",
+      "slug": "decision-rights",
+      "title": "Decision rights & desain organisasi",
+      "pillar": "Organisasi",
+      "lens": "Penerapan",
+      "dek": "Delapan Desember lalu kita bedah mengapa insentif principal-agent melenceng; hari ini kita pasang bingkai strukturalnya, yaitu siapa berhak memutus dan siapa hanya berhak menasihati, agar masalah agensi tidak diselesaikan dengan harapan melainkan dengan nama dan tenggat."
     }
   ],
   "theses": [
@@ -594,5 +603,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-14"
 }
