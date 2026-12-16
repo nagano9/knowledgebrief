@@ -603,6 +603,15 @@
       "pillar": "Decision",
       "lens": "Penerapan",
       "dek": "Sepuluh hari lalu bias konfirmasi dan jejak sunken cost dijelaskan sebagai konsep, kemarin decision rights sebagai desain organisasi; edisi ini menutup celah di antara keduanya dengan prosedur penilaian yang mengubah urutan pembuktian, bukan niat baik peserta rapat."
+    },
+    {
+      "uid": "mxpyhbr2psoz",
+      "date": "2026-12-16",
+      "slug": "strategy-hypothesis",
+      "title": "Strategi sebagai hipotesis",
+      "pillar": "Strategy",
+      "lens": "Konsep",
+      "dek": "Setelah kemarin memakai debias pada penilaian, hari ini pengujiannya dipasang pada rencana itu sendiri: strategi diperlakukan sebagai dugaan bertanggal kedaluwarsa, bukan dokumen yang dinilai dari kepatuhan."
     }
   ],
   "theses": [
@@ -612,5 +621,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }
