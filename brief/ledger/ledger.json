@@ -612,6 +612,15 @@
       "pillar": "Strategy",
       "lens": "Konsep",
       "dek": "Setelah kemarin memakai debias pada penilaian, hari ini pengujiannya dipasang pada rencana itu sendiri: strategi diperlakukan sebagai dugaan bertanggal kedaluwarsa, bukan dokumen yang dinilai dari kepatuhan."
+    },
+    {
+      "uid": "mxqyfonvbs1g",
+      "date": "2026-12-17",
+      "slug": "where-how-to-win",
+      "title": "Di mana bermain & bagaimana menang",
+      "pillar": "Strategy",
+      "lens": "Konsep",
+      "dek": "Kemarin strategi diperlakukan sebagai hipotesis yang menunggu ujian; hari ini hipotesis itu dituntut turun menjadi rantai pilihan yang menyebut namanya sendiri dan menagih ongkosnya pada alokasi modal, orang, serta perhatian manajemen."
     }
   ],
   "theses": [
@@ -621,5 +630,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
