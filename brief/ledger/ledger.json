@@ -621,6 +621,15 @@
       "pillar": "Strategy",
       "lens": "Konsep",
       "dek": "Kemarin strategi diperlakukan sebagai hipotesis yang menunggu ujian; hari ini hipotesis itu dituntut turun menjadi rantai pilihan yang menyebut namanya sendiri dan menagih ongkosnya pada alokasi modal, orang, serta perhatian manajemen."
+    },
+    {
+      "uid": "mxsbo7pbwy3z",
+      "date": "2026-12-18",
+      "slug": "sintesis-pekanan",
+      "title": "Sintesis pekanan & rekapitulasi tesis",
+      "pillar": "Sintesis",
+      "lens": "Sintesis",
+      "dek": "Kemarin kita memutuskan di mana bermain dan bagaimana menang; hari ini kita periksa siapa yang memegang hak menghentikan permainan ketika hipotesisnya gugur."
     }
   ],
   "theses": [
@@ -630,5 +639,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }
