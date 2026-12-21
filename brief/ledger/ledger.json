@@ -630,6 +630,15 @@
       "pillar": "Sintesis",
       "lens": "Sintesis",
       "dek": "Kemarin kita memutuskan di mana bermain dan bagaimana menang; hari ini kita periksa siapa yang memegang hak menghentikan permainan ketika hipotesisnya gugur."
+    },
+    {
+      "uid": "mxwlm934pbc1",
+      "date": "2026-12-21",
+      "slug": "capital-cost",
+      "title": "Biaya modal & hurdle rate",
+      "pillar": "Finance",
+      "lens": "Konsep",
+      "dek": "Setelah pekan lalu strategi diperlakukan sebagai hipotesis dan pilihan arena diuji, edisi ini masuk ke gerbang angkanya: hurdle rate yang menentukan hipotesis mana yang benar-benar dibiayai."
     }
   ],
   "theses": [
@@ -639,5 +648,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-21"
 }
