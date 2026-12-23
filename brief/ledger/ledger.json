@@ -648,6 +648,15 @@
       "pillar": "Knowledge",
       "lens": "Konsep",
       "dek": "Edisi 21 Desember menaruh disiplin pada angka lewat hurdle rate; hari ini kita menaruh disiplin pada suara yang mengalahkan angka bahkan sebelum angkanya dihitung."
+    },
+    {
+      "uid": "mxzj7893nzov",
+      "date": "2026-12-23",
+      "slug": "uncertainty-capex",
+      "title": "Keputusan di bawah ketidakpastian",
+      "pillar": "Decision",
+      "lens": "Konsep",
+      "dek": "Setelah kemarin kita menguji kalibrasi keahlian dan dua hari lalu menambatkan hurdle rate, edisi ini turun satu tingkat ke ruang persetujuan: bagaimana memutuskan belanja modal ketika harga jual atau tarif belum terkontrak, tanpa berpura-pura presisi."
     }
   ],
   "theses": [
@@ -657,5 +666,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
