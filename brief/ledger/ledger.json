@@ -657,6 +657,15 @@
       "pillar": "Decision",
       "lens": "Konsep",
       "dek": "Setelah kemarin kita menguji kalibrasi keahlian dan dua hari lalu menambatkan hurdle rate, edisi ini turun satu tingkat ke ruang persetujuan: bagaimana memutuskan belanja modal ketika harga jual atau tarif belum terkontrak, tanpa berpura-pura presisi."
+    },
+    {
+      "uid": "my0yvy950ld8",
+      "date": "2026-12-24",
+      "slug": "org-learning",
+      "title": "Organisasi belajar vs sekadar menumpuk dokumen",
+      "pillar": "Knowledge",
+      "lens": "Konsep",
+      "dek": "Kemarin kita menyiapkan keputusan saat informasi belum lengkap; hari ini kita menagih siapa yang membayar biaya memahami ulang alasan keputusan itu enam bulan kemudian."
     }
   ],
   "theses": [
@@ -666,5 +675,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
