@@ -666,6 +666,15 @@
       "pillar": "Knowledge",
       "lens": "Konsep",
       "dek": "Kemarin kita menyiapkan keputusan saat informasi belum lengkap; hari ini kita menagih siapa yang membayar biaya memahami ulang alasan keputusan itu enam bulan kemudian."
+    },
+    {
+      "uid": "my2dzgnn5pj4",
+      "date": "2026-12-25",
+      "slug": "sintesis-pekanan",
+      "title": "Sintesis pekanan & rekapitulasi tesis",
+      "pillar": "Sintesis",
+      "lens": "Sintesis",
+      "dek": "Kemarin edisi berhenti pada perbedaan antara organisasi yang belajar dan organisasi yang menumpuk dokumen; hari ini keempat edisi pekan ini diadu satu terhadap yang lain untuk melihat alat mana yang saling menopang dan tesis mana yang gugur saat dihadapkan pada skala belanja 2026."
     }
   ],
   "theses": [
@@ -675,5 +684,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
