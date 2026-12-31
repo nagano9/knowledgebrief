@@ -702,6 +702,15 @@
       "pillar": "Knowledge",
       "lens": "Konsep",
       "dek": "Setelah kemarin menguji siapa yang menanggung risiko ketika insentif tidak sejajar, hari ini menunjuk aset yang tidak pernah masuk neraca dan keluar lewat pintu bersama orangnya; edisi 24 Desember sudah memisahkan organisasi belajar dari tumpukan dokumen, kini masuk ke mekanisme pemindahannya."
+    },
+    {
+      "uid": "myaz3vr6i75p",
+      "date": "2026-12-31",
+      "slug": "bias-sunk-cost",
+      "title": "Bias & sunken-cost",
+      "pillar": "Decision",
+      "lens": "Konsep",
+      "dek": "Kemarin kita melihat bahwa pengalaman yang tidak pernah dieksplisitkan tetap tinggal di kepala orang. Hari ini kita lihat akibat kejamnya: bila bukti kegagalan hanya tersimpan sebagai ingatan privat, satu-satunya catatan resmi yang tersisa adalah uang yang sudah dikeluarkan."
     }
   ],
   "theses": [
@@ -711,5 +720,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
