@@ -711,6 +711,15 @@
       "pillar": "Decision",
       "lens": "Konsep",
       "dek": "Kemarin kita melihat bahwa pengalaman yang tidak pernah dieksplisitkan tetap tinggal di kepala orang. Hari ini kita lihat akibat kejamnya: bila bukti kegagalan hanya tersimpan sebagai ingatan privat, satu-satunya catatan resmi yang tersisa adalah uang yang sudah dikeluarkan."
+    },
+    {
+      "uid": "mycesxnw3hqy",
+      "date": "2027-01-01",
+      "slug": "sintesis-pekanan",
+      "title": "Sintesis pekanan & rekapitulasi tesis",
+      "pillar": "Sintesis",
+      "lens": "Sintesis",
+      "dek": "Empat edisi terakhir menunjuk ke satu simpul yang sama, dan sintesis ini menguji apakah simpul itu benar kapasitas serap, bukan ketersediaan modal."
     }
   ],
   "theses": [
@@ -720,5 +729,5 @@
       "thesis": "Strategi sebaiknya diperlakukan sebagai hipotesis operasional yang punya sinyal pembukti dan sinyal pembatal."
     }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
